@@ -1,0 +1,16 @@
+{
+  "angular-schematics.schematicsDefaultOptions": {
+    "@schematics/angular:component": {
+      "style": "scss",
+      "skipTests": true,
+      "standalone": true,
+      "changeDetection": "OnPush",
+      "externalTemplates": true,
+      "imports": ["CommonModule: '@angular/common'"]
+    },
+    "angular-*": {
+      "externalTemplate": true,
+      "skipStyle": true
+    }
+  }
+}

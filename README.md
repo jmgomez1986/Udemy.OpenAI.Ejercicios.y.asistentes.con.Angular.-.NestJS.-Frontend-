@@ -1,59 +1,55 @@
 # AngularGpt
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.0.
+Pasos para ejecutar en dev
 
-## Development server
+1. Instalar dependencias con `npm install`
+2. Ejecutar `ng serve` para levantar el servidor de desarrollo.
+3. Navegar a `http://localhost:4200/`
 
-To start a local development server, run:
+# Curso Udemy OpenAI: Ejercicios y asistentes con Angular + NestJS (Fernando Herrera)
 
-```bash
-ng serve
-```
+Este es un curso en el cual aprenderemos de forma práctica, a utilizar la librería de OpenAI con Node y Angular, donde nuestro backend será quien hable con OpenAI y el backend hecho en NestJS será quien haga las respuestas y los flujos (streams) de información hacia el cliente que estará hecho en Angular y Tailwind.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Puntualmente usaremos la librería de OpenAI para:
 
-## Code scaffolding
+- Generar audios basados en textos
+- Generar textos basados en audio
+- Subtítulos
+- Transcripciones
+- Traducciones a diferentes idiomas
+- Carga de archivos al backend para enviarlos a OpenAI
+- Generación de imágenes
+- Variaciones
+- Imágenes nuevas
+- Crear máscara para editar porciones de las mismas mediante AI
+- Generar consultas sobre cualquier tema
+- Asistentes de personalizados
+- Entrenar asistente con material personalizado
+- Darle personalidad
+- Instruirlo
+- Consumir su api
+- Assistant API
+- Creación de "threads"
+- Creación de mensajes
+- Creación de "run"
+- Ejecución y espera de los "run"
+- Mensajes de respuesta
+- Creación y consumo de un API personalizado para los asistentes en NestJS
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Este curso está pensado para realizar una integración de Angular hacia un backend en Node/Nest, todo el código escrito está en TypeScript.
 
-```bash
-ng generate component component-name
-```
+## Secciones
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- Seccion 01: Introducción
+- Seccion 02: Frontend - Diseño y creación de la aplicación
+- Seccion 02: Frontend - Diseño y creación de la aplicación
+- Seccion 03: Backend - Caso de uso - Ortografía
+- Seccion 04: Frontend - Ortografía
+- Seccion 05: Backend - ProsCos Discusser - Streams
+- Seccion 06: Frontend - ProsCons - Discusser Streams
+- Seccion 07: Backend - Traducciones
+- Seccion 08: Frontend - Traducciones
+- Seccion 09: Backend - Texto a audio
+- Seccion 10: Frontend - Texto a audio
+- Seccion 11: Backend - Audio a texto
+- Seccion 12: Frontend - Audio a texto
