@@ -9,6 +9,8 @@
 
       @if (audioUrl) {
       <audio controls autoplay [src]="audioUrl" type="audio/mp3" class="mt-2 w-full"></audio>
+      } @if (imageInfo) {
+      <img [src]="imageInfo.url" [alt]="imageInfo.alt" class="w-96 h-96 rounded-xl" />
       }
     </div>
   </div>

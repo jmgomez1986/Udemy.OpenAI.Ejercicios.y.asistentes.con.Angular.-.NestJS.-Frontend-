@@ -22,10 +22,6 @@ export default class AudioToTextPage {
   public isLoading = signal(false);
   public openAiService = inject(OpenAiService);
 
-  handleMessage(prompt: string) {
-    console.log({ prompt });
-  }
-
   handleMessageWithFile({ prompt, file }: TextMessageEvent) {
     const text = prompt ?? file.name ?? 'Traduce el audio';
     this.isLoading.set(true);
@@ -37,7 +33,6 @@ export default class AudioToTextPage {
 
   handleResponse(resp: AudioToTextResponse | null) {
     this.isLoading.set(false);
-    console.log('Audio to Text Response:', resp);
     if (!resp) return;
 
     const text = `## Transcripción:

@@ -1,3 +1,5 @@
+import { ImageInfo } from './images';
+
 export interface Message {
   text: string;
   isGpt: boolean;
@@ -7,4 +9,5 @@ export interface Message {
     message: string;
   };
   audioUrl?: string;
+  imageInfo?: ImageInfo;
 }
