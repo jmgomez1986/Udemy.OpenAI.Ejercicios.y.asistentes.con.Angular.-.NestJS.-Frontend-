@@ -54,7 +54,7 @@ export default class ImageTunningPage {
         text: resp.revised_prompt,
         imageInfo: {
           url: resp.imageUrl,
-          alt: resp.openAIUrl,
+          alt: resp.revised_prompt,
         },
       },
     ]);

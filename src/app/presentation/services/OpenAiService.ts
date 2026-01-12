@@ -1,7 +1,8 @@
 import { Injectable } from '@angular/core';
-import { from } from 'rxjs';
+import { from, Observable, of, tap } from 'rxjs';
 import {
   audioToTextUseCase,
+  createThreadUseCase,
   imageGenerationUseCase,
   imageVariationUseCase,
   orthographyUseCase,
@@ -10,6 +11,7 @@ import {
   textToAudioUseCase,
   translateTextUseCase,
 } from '../../core/use-cases';
+import { postQuestionUseCase } from '../../core/use-cases/assistant/post-question.use-case';
 
 @Injectable({
   providedIn: 'root',
@@ -45,5 +47,21 @@ export class OpenAiService {
 
   imageVariation(originalImage: string) {
     return from(imageVariationUseCase(originalImage));
+  }
+
+  createThread(): Observable<string> {
+    if (localStorage.getItem('thread')) {
+      return of(localStorage.getItem('thread')!);
+    }
+
+    return from(createThreadUseCase()).pipe(
+      tap((thread) => {
+        localStorage.setItem('thread', thread);
+      })
+    );
+  }
+
+  postQuestion(threadId: string, question: string) {
+    return from(postQuestionUseCase(threadId, question));
   }
 }

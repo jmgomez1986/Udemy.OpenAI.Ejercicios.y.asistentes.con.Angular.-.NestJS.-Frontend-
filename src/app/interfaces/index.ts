@@ -11,3 +11,4 @@ export * from './text-to-audio-response.interface';
 export * from './audio-to-text-response.interface';
 export * from './image-generation-response.interface';
 export * from './image-variation-response.interface';
+export * from './question.response';
